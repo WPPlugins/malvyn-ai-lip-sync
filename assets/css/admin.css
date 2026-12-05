@@ -1,0 +1,43 @@
+/**
+ * Malvyn AI Lip Sync — admin styles.
+ */
+
+.mals-settings .mals-balance-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #3858e9;
+	padding: 12px 16px;
+	margin: 16px 0 8px;
+	max-width: 720px;
+}
+
+.mals-settings .mals-balance-panel p {
+	margin: 6px 0;
+}
+
+.mals-settings .mals-rates {
+	color: #646970;
+}
+
+.mals-settings #mals-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.mals-settings #mals-test-result.mals-test-ok {
+	color: #008a20;
+}
+
+.mals-settings #mals-test-result.mals-test-error {
+	color: #b32d2e;
+}
+
+.mals-settings .mals-privacy-note {
+	max-width: 720px;
+	color: #646970;
+	margin-top: 20px;
+}
+
+.mals-jobs-page .mals-job-error {
+	color: #b32d2e;
+}
